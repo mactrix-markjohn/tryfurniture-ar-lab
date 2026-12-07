@@ -1,0 +1,119 @@
+.top, .tray {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    padding: 13px;
+    background-color: rgba(247, 244, 235, 0.96);
+    border-radius: 16px;
+    color: #22261f;
+}
+.top { top: 7px; }
+.tray { bottom: 8px; }
+.title {
+    font-size: 21px;
+    -unity-font-style: bold;
+    white-space: normal;
+    margin: 0 0 4px 0;
+}
+.hint { font-size: 13px; white-space: normal; margin: 0; color: #485146; }
+.row { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.selection { flex-grow: 1; white-space: normal; font-size: 13px; -unity-font-style: bold; }
+.code { font-size: 29px; -unity-font-style: bold; }
+Button {
+    min-height: 44px;
+    padding: 4px 13px;
+    margin: 3px;
+    font-size: 13px;
+    border-width: 1px;
+    border-radius: 10px;
+    border-color: #c9ccbf;
+    background-color: #f7f4eb;
+    color: #22261f;
+    white-space: normal;
+}
+Button:hover { background-color: #e8eadd; }
+Button.primary { background-color: #313f30; color: #f9fbf6; border-color: #313f30; }
+TextField { min-height: 44px; margin: 6px 3px; color: #22261f; }
+TextField .unity-base-field__label { min-width: 90px; }
+TextField .unity-base-field__input { background-color: #fffdf7; color: #22261f; }
+.list { max-height: 245px; margin-top: 4px; }
+.list Button { -unity-text-align: middle-left; }
+.trace-layer { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.reticle {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    translate: -50% -50%;
+    border-width: 2px;
+    border-radius: 15px;
+    border-color: rgba(255, 255, 255, 0.45);
+}
+.reticle.valid { border-color: #ffffff; }
+.reticle.snapped { border-color: #f0a026; border-width: 3px; }
+.trace-label {
+    position: absolute;
+    translate: -50% -50%;
+    padding: 2px 7px;
+    border-radius: 7px;
+    background-color: rgba(34, 38, 31, 0.78);
+    color: #ffffff;
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+.trace-label.active { background-color: #f0a026; color: #22261f; }
+.room-item {
+    -unity-text-align: middle-left;
+    white-space: normal;
+}
+.viewer-label {
+    position: absolute;
+    translate: -50% -50%;
+    padding: 2px 8px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.86);
+    color: #4a4642;
+    font-size: 11px;
+}
+.viewer-label.room-label {
+    padding: 4px 11px;
+    background-color: rgba(44, 42, 40, 0.82);
+    color: #ffffff;
+    font-size: 13px;
+    -unity-font-style: bold;
+}
+Button.chip { min-height: 36px; padding: 2px 12px; border-radius: 18px; }
+Button.chip.selected { background-color: #313f30; color: #f9fbf6; border-color: #313f30; }
+Button.finish-tile {
+    width: 60px;
+    height: 54px;
+    min-height: 54px;
+    padding: 0;
+    margin: 3px;
+    border-radius: 10px;
+    border-width: 2px;
+    border-color: rgba(0, 0, 0, 0.12);
+    justify-content: flex-end;
+    -unity-background-scale-mode: scale-and-crop;
+    overflow: hidden;
+}
+Button.finish-tile.selected { border-color: #313f30; border-width: 3px; }
+.tile-caption {
+    font-size: 10px;
+    padding: 1px 2px;
+    margin: 0;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    background-color: rgba(255, 255, 255, 0.86);
+    color: #22261f;
+}
+Button.swatch {
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+    padding: 0;
+    margin: 3px;
+    border-radius: 17px;
+    border-width: 2px;
+    border-color: rgba(0, 0, 0, 0.15);
+}
+Button.swatch.selected { border-color: #313f30; border-width: 3px; }

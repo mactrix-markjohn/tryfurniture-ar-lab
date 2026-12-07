@@ -1,0 +1,28 @@
+{
+  "name": "tryfurniture-marketplace",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/run.mjs dev",
+    "dev:firebase": "node scripts/run.mjs dev --firebase",
+    "build": "next build",
+    "start": "node scripts/run.mjs start"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "firebase": "13.4.0",
+    "firebase-admin": "14.5.1",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "type": "module",
+  "private": true,
+  "overrides": {
+    "@grpc/grpc-js": "^1.13.6"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "projects": {
+    "default": "mkebliv-4057f",
+    "hosting": "mactrix-xr-space"
+  },
+  "targets": {
+    "mactrix-xr-space": {
+      "hosting": {
+        "tryfurniture": ["mactrixxr-tryfurniture"]
+      }
+    }
+  }
+}

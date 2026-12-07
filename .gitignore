@@ -1,0 +1,22 @@
+.DS_Store
+/marketplace/node_modules/
+/marketplace/.next/
+/marketplace/.next-preview/
+/marketplace/.data/
+/marketplace/.env*
+!/marketplace/.env.example
+/.firebase/
+/firebase-debug.log*
+/firestore-debug.log*
+/unity/**/Library/
+/unity/**/Logs/
+/unity/**/UserSettings/
+/unity/**/Temp/
+/unity/**/Obj/
+/unity/**/Build/
+/unity/**/Builds/
+/unity/**/*.csproj
+/unity/**/*.sln
+# Firebase client config files hold API keys; keep them out of this public repository.
+/unity/**/GoogleService-Info.plist*
+/unity/**/google-services.json*

@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // The marketplace API uses the Admin SDK and enforces ownership before every write.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
